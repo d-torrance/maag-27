@@ -52,23 +52,27 @@
   label: "Saturday, April 24"
   room: "Skiles TBA"
   slots:
-    - start: "09:00"
-      end: "09:30"
+    - start: "08:30"
+      end: "09:00"
       kind: break
       title: "Coffee and pastries"
-    - start: "09:30"
-      end: "10:20"
+    - start: "09:00"
+      end: "09:50"
       kind: talk
       title: "Invited talk (speaker to be announced)"
-    - start: "10:30"
-      end: "11:20"
+    - start: "10:00"
+      end: "10:50"
       kind: talk
       title: "Invited talk (speaker to be announced)"
-    - start: "11:30"
-      end: "12:20"
+    - start: "11:00"
+      end: "11:50"
       kind: talk
       title: "Invited talk (speaker to be announced)"
-    - start: "12:20"
+    - start: "12:00"
+      end: "12:30"
+      kind: poster
+      title: "Poster blitz"
+    - start: "12:30"
       end: "14:00"
       kind: break
       title: "Lunch"
@@ -77,13 +81,13 @@
       kind: talk
       title: "Invited talk (speaker to be announced)"
     - start: "15:00"
-      end: "15:30"
+      end: "15:50"
+      kind: talk
+      title: "Invited talk (speaker to be announced)"
+    - start: "16:00"
+      end: "17:00"
       kind: poster
-      title: "Poster blitz"
-    - start: "15:30"
-      end: "17:30"
-      kind: poster
-      title: "Poster session and reception"
+      title: "Poster session"
 
 - day: sunday
   date: 2027-04-25

@@ -56,10 +56,9 @@ transit ride of the Skiles Building.
 
 ## Meals
 
-Coffee and pastries are provided each morning, and there is a reception during
-Saturday's poster session. Lunch on Saturday is on your own — there are many
-options in Technology Square and along West Peachtree Street, a short walk from
-Skiles. We will circulate suggestions closer to the meeting.
+Coffee and pastries are provided each morning. Lunch on Saturday is on your
+own — there are many options in Technology Square and along West Peachtree
+Street, a short walk from Skiles. We will circulate suggestions closer to the meeting.
 
 Please note any dietary restrictions on the registration form.
 

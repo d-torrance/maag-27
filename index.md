@@ -23,8 +23,8 @@ entering the field. Talks are aimed at a broad audience.
 - **A [Macaulay2 mini-workshop]({{ '/workshop/' | relative_url }})** with
   hands-on sessions, opening the meeting on Friday afternoon.
 - **A [poster session]({{ '/posters/' | relative_url }})** on Saturday
-  afternoon, preceded by a poster blitz. Graduate students and postdocs are
-  especially encouraged to present.
+  afternoon, with a poster blitz before lunch. Graduate students and postdocs
+  are especially encouraged to present.
 
 ## Registration and travel support
 

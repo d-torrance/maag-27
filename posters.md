@@ -1,12 +1,12 @@
 ---
 layout: page
 title: Poster Session
-subtitle: "Saturday afternoon, preceded by a poster blitz."
+subtitle: "Saturday afternoon, with a poster blitz before lunch."
 math: true
 ---
 
-MAAG 2027 includes a **poster session** on Saturday afternoon, preceded by a
-short **poster blitz** in which each presenter gives a one-slide, one-minute
+MAAG 2027 includes a **poster session** on Saturday afternoon and, before lunch,
+a short **poster blitz** in which each presenter gives a one-slide, one-minute
 advertisement for their poster.
 
 Graduate students, postdocs, and undergraduates are especially encouraged to
